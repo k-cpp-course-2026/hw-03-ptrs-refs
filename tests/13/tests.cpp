@@ -2,6 +2,7 @@
 #include "doctest.h"
 #include <algorithm>
 #include <random>
+#include <numeric>
 
 void calculateStats(const int *arr, int size, int& minVal, int& maxVal, long long& sum);
 
